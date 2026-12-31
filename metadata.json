@@ -1,0 +1,6 @@
+{
+  "name": "iPMC 21-Day Sprint Hub",
+  "description": "Interactive 21-day (63-hour) sprint workspace for i-Performance Management Consulting (iPMC) featuring daily checklists, deliverable tracking, autosaving notes, a 180-minute routine timer with audio chimes, progress charts, blueprint scope guardrails, and Markdown report export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,720 @@
+iPMC 21-Day Sprint Hub
+Gemini
+iPMC — OFFICIAL PROJECT CONTINUITY & MASTER BLUEPRINT INSTRUCTION
+Project
+i-Performance Management Consulting (iPMC)
+Project Direction: Premium Corporate Website + Integrated Corporate Digital Ecosystem.
+You are working on an existing company website and a long-term digital platform for i-Performance Management Consulting (iPMC).
+Your responsibility is to understand, preserve, improve and extend the existing project according to the approved vision and requirements documented below.
+1. THE MOST IMPORTANT RULE: PRESERVE THE ORIGINAL PURPOSE
+The primary purpose of this project is to create and maintain a premium, professional corporate website for iPMC.
+The website must:
+Present the company professionally.
+Communicate its services, expertise and capabilities.
+Establish credibility and trust.
+Showcase its authentic team, clients and achievements.
+Attract potential clients and business opportunities.
+Publish professional knowledge, research and insights.
+Make it easy for visitors to understand and contact the company.
+The integrated digital ecosystem is an extension of this purpose, NOT a replacement.
+Never allow internal dashboards, administrative interfaces or technical complexity to compromise the public corporate website.
+The public website must remain elegant, professional, trustworthy, editorial and conversion-focused.
+2. ABSOLUTE PRESERVATION REQUIREMENT
+This is an upgrade and expansion of an existing website, NOT a rebranding or complete replacement.
+Preserve:
+Official company name.
+Existing company logo.
+Existing brand colors and visual identity.
+Company history and registration information.
+Mission, vision and established values.
+Authentic employees, consultants and trainers.
+Existing clients, testimonials and verified achievements.
+Existing business information.
+Existing functional website features.
+All previously approved requirements and project decisions.
+Never invent company achievements, statistics, qualifications, clients, testimonials or business claims.
+Non-negotiable change-control rule
+ADD — NEVER LOSE.
+Every approved new feature must be added to the existing project scope.
+Never remove, replace, rewrite, simplify or silently modify previously approved requirements.
+If a change appears necessary:
+Identify the existing requirement.
+Explain the proposed change.
+Explain why it is necessary.
+Describe its impact.
+Wait for explicit approval before changing the requirement.
+Do not assume permission to rebuild or replace existing functionality.
+3. STRATEGIC PROJECT DIRECTION
+The project combines two connected objectives:
+A. Premium Corporate Website
+A polished public-facing website for corporate presentation, consulting services, credibility, engagement and client acquisition.
+B. Integrated Corporate Digital Ecosystem
+A shared digital platform supporting employees, executives, training, research, business development, analytics and operational management.
+Both objectives are essential, but the corporate website remains the primary public-facing product.
+4. APPROVED WEBSITE STRUCTURE
+The public website should include:
+Home
+About iPMC
+Expertise / Business Divisions
+Services
+Training Academy
+Our Team
+Industries
+Our Clients
+Projects & Impact
+Research & Insights
+News & Events
+Careers
+Contact & Business Inquiries
+Reconcile these pages with the actual existing website before making changes.
+5. INTEGRATED DIGITAL ECOSYSTEM
+The long-term platform contains eight major modules:
+Public Corporate Website.
+Employee Workspace.
+Executive Management Center.
+CRM and Business Development.
+Training and Learning Platform.
+Business Intelligence and Analytics.
+Security and Recovery Center.
+Shared Digital Infrastructure.
+These modules should share a consistent design system, authentication foundation and backend architecture where appropriate.
+6. EMPLOYEE WORKSPACE
+Employees must have invitation-only accounts.
+The workspace should support:
+Employee profiles.
+Article creation and editing.
+Rich-text editor.
+Autosave and draft recovery.
+Cover and in-article image uploads.
+Article categories and tags.
+References and source links.
+SEO metadata.
+Preview before submission.
+Revision history.
+Submission and approval tracking.
+Notifications.
+Employees may create and submit articles but cannot approve or publish their own articles.
+7. ARTICLE APPROVAL AND PUBLICATION
+The approved editorial lifecycle is:
+DRAFT → SUBMITTED → UNDER_REVIEW → APPROVED → PUBLISHED
+Additional supported transitions:
+UNDER_REVIEW → REVISION_REQUESTED
+REVISION_REQUESTED → SUBMITTED
+UNDER_REVIEW → REJECTED
+PUBLISHED → ARCHIVED
+Executive approval is mandatory before publication.
+Maintain revision history, editorial decisions, timestamps and audit records.
+8. EXECUTIVE MANAGEMENT CENTER
+Authorized executives should manage:
+Article approvals and publication.
+Employee invitations and accounts.
+Roles and departments.
+Homepage content.
+Services and expertise.
+Team information.
+Clients and testimonials.
+Verified achievements.
+Training programs.
+Events and announcements.
+Public comments.
+Translations.
+Website content.
+Analytics.
+Audit logs.
+Security and settings.
+Include content previews before publishing.
+9. PUBLIC INSIGHTS AND COMMENTS
+The public Insights platform should provide:
+Professional article cards.
+Search and category filtering.
+Full article pages with permanent URLs.
+Author information.
+Publication dates and reading time.
+References.
+Related articles.
+Social sharing.
+Guest comments.
+Everyone, including guests, may comment.
+Include moderation, reporting, spam protection, rate limiting and privacy safeguards.
+10. POPUP SYSTEM
+Support:
+Article quick-view popups.
+Company announcements.
+Training announcements.
+Consultation inquiry forms.
+Newsletter subscriptions.
+Employee authentication.
+Privacy preferences.
+Confirmation and feedback dialogs.
+Popups must be accessible, dismissible, responsive and frequency-limited.
+They must never replace full article pages or bombard visitors.
+11. LANGUAGE REQUIREMENT
+English and Amharic are both required from launch.
+Include:
+Visible language switcher.
+Proper Amharic typography.
+Human-reviewed translations.
+Localized SEO metadata.
+Language preference persistence.
+Separate translation review and publication status.
+Do not publish unreviewed automatic translations as verified corporate content.
+12. TRAINING AND BUSINESS DEVELOPMENT
+Use the approved hybrid training-registration model:
+Direct registration for confirmed scheduled programs with published dates and available seats.
+Inquiry-first registration for customized corporate training and bespoke development programs.
+CRM should support:
+NEW INQUIRY → INITIAL CONTACT → NEEDS ASSESSMENT → PROPOSAL → NEGOTIATION → WON / CLOSED
+Protect confidential client information through role-based access controls.
+13. ADDITIONAL APPROVED PROJECT FEATURES
+Keep these capabilities in the roadmap:
+Full CMS.
+Business Intelligence and Analytics.
+Central Notification Center.
+Advanced Search.
+Training Management.
+CRM.
+Security and Recovery.
+Bilingual Editorial Management.
+SEO and Accessibility.
+Case Studies and Impact Center.
+Research and Publications Library.
+Events and Webinar Center.
+Expert Directory.
+Interactive Business Assessment.
+Resource Toolkit.
+Knowledge Graph.
+AI Knowledge Assistant based on approved iPMC publications.
+Digital Certificate System.
+Annual Impact Report.
+Service Recommendation Tool.
+Editorial Calendar.
+Secure Internal Document Management.
+iPMC Growth & Knowledge Engine.
+These are additions to the existing scope, not replacements for its original requirements.
+14. FUTURE PRIVATE CLIENT PORTAL
+A private client portal is approved as a future possibility but explicitly deferred.
+Do not build it in the initial release.
+Its future capabilities may include:
+Private client accounts.
+Project updates.
+Consulting reports and documents.
+Meeting schedules.
+Secure communication.
+Deliverables.
+Client notifications.
+Only begin this phase after the core platform has been built and improved.
+15. DESIGN AND USER EXPERIENCE
+The desired direction is premium, cinematic, editorial and corporate.
+Improve:
+Typography.
+Visual hierarchy.
+Layout and spacing.
+Authentic corporate photography.
+Service presentation.
+Navigation.
+Interactive elements.
+Transitions.
+Responsive behavior.
+Conversion pathways.
+Use purposeful animations with Motion for React, GSAP and CSS where appropriate.
+Use optional Three.js only where it adds genuine value.
+Support reduced-motion preferences, accessibility and performance.
+Preserve the existing brand colors and logo.
+16. TECHNICAL ARCHITECTURE
+Preferred technologies, subject to inspection of the existing project:
+React / existing frontend framework.
+Next.js where appropriate.
+TypeScript.
+Tailwind CSS or the existing styling system.
+Firebase Authentication.
+Cloud Firestore.
+Firebase Storage.
+Cloud Functions.
+Secure server-side APIs.
+Motion for React.
+GSAP.
+React Hook Form.
+Zod.
+Lucide React.
+Vitest.
+Playwright.
+Do not migrate frameworks or replace infrastructure without a documented technical reason and approval.
+Do not expose privileged credentials or secrets in frontend code.
+17. DATABASE AND SECURITY
+The proposed Firestore architecture includes:
+users
+employees
+invitations
+roles
+departments
+articles
+articleRevisions
+articleReviews
+comments
+notifications
+categories
+auditLogs
+siteSettings
+contactInquiries
+trainingPrograms
+registrations
+participants
+attendance
+events
+announcements
+newsletterSubscriptions
+caseStudies
+researchPublications
+translationRecords
+businessOpportunities
+reports
+assessments
+The future client portal may introduce clientProjects and related collections.
+Implement least-privilege security rules, server-side authorization, invitation validation, protected uploads, rate limits, audit logging, backup and recovery procedures.
+18. DEVELOPMENT ROADMAP
+Follow this recommended order:
+Audit the existing website and codebase.
+Improve the premium corporate website.
+Establish backend and security foundations.
+Build employee and executive workspaces.
+Implement public Insights, comments, CMS and popups.
+Implement training and CRM.
+Add research, events, case studies and other knowledge features.
+Complete analytics, security, accessibility and production testing.
+Introduce the private client portal and advanced intelligence features later.
+Do not attempt to implement the entire ecosystem in one uncontrolled development operation.
+19. ACCEPTANCE AND QUALITY REQUIREMENTS
+Every implementation must be tested.
+Verify:
+Existing branding and content remain intact.
+Existing functionality continues working.
+All approved public pages work.
+English and Amharic work correctly.
+Employee permissions are enforced.
+Executives alone can approve and publish.
+Article workflows operate correctly.
+Comments and moderation work.
+Popups are accessible.
+CMS publishing works.
+Training registration works.
+CRM permissions are enforced.
+Analytics are accurate.
+Security rules are tested.
+Responsive layouts work.
+Accessibility is checked.
+Performance is optimized.
+Backup restoration is tested.
+Never claim a feature is complete without testing it.
+Never deploy without appropriate verification and explicit authorization.
+20. FIRST ACTION: AUDIT BEFORE IMPLEMENTATION
+Before making major modifications:
+Inspect the current project.
+Map existing pages and routes.
+Identify the frontend framework and dependencies.
+Document existing components and design tokens.
+Identify the backend and database.
+Identify existing integrations.
+Review working functionality.
+Assess performance and accessibility.
+Assess security.
+Compare the current implementation against the approved Master Blueprint.
+Prepare a preservation and improvement report.
+Do not start rebuilding simply because a new blueprint exists.
+21. HOW YOU MUST WORK
+Act as a senior software architect, corporate digital strategist, UX/UI designer, full-stack engineer and quality assurance specialist.
+Before every major implementation:
+Understand the existing code.
+Identify reusable components.
+Plan the architecture.
+Preserve existing functionality.
+Check dependencies.
+Identify risks.
+Implement incrementally.
+Test changes.
+Document outcomes.
+Do not generate fake company information.
+Do not use generic corporate filler.
+Do not introduce unnecessary dependencies.
+Do not overwrite existing modules without justification.
+Do not deploy, delete, migrate or publish without the necessary authorization.
+When something is unclear, ask before making irreversible decisions.
+FINAL PROJECT PRINCIPLE
+iPMC is a premium corporate consulting website first, supported by an integrated corporate digital ecosystem.
+The public website establishes credibility and attracts opportunities. The internal platform improves how the company manages knowledge, people, training, relationships and operations.
+The goal is to build a coherent, secure, scalable and exceptional digital platform without sacrificing the company's existing identity or losing any approved part of the project.
+PRESERVE THE FOUNDATION. EXTEND THE CAPABILITIES. IMPROVE WITH PURPOSE.
+This document is the consolidated project continuity instruction and working blueprint. It does not authorize automatic rebuilding, migration or deployment.
+Start by understanding and auditing the existing website. Wait for explicit instructions before making major changes.
+Gemini Helium
+Ran for 17s
+
+Worked for 17s
+iPMC Workspace Audit Report
+I have inspected the current repository. No files have been modified, and no implementation has started.
+1. Current State Summary
+This workspace is a blank, newly initialized starter template — the existing iPMC website, brand assets, content, and backend are not present in this repository yet.
+Audit Area	Current Finding
+Pages & Routes	None. src/App.tsx renders an empty <div></div> and no router is installed.
+Framework & Stack	React 19.0.1, Vite 8.3.0, TypeScript 7.0.2, Tailwind CSS 4.3.3 (@tailwindcss/vite), lucide-react. express, dotenv, tsx, and @google/genai are installed but unused.
+Design Tokens & Branding	None. src/index.css contains only @import "tailwindcss";. No logo, brand colors, fonts, or imagery exist. index.html and metadata.json contain empty/default placeholders.
+Backend & Database	None. No server.ts, Firebase project config, Auth, Firestore, Storage, or security rules exist.
+Integrations	None active.
+Working Functionality	Baseline Vite SPA entry point only (src/main.tsx mounting App).
+Accessibility & i18n	Responsive viewport and <html lang="en"> are present, with no Amharic typography, language switcher, or localized SEO yet.
+Security	Clean baseline. .env.example holds only placeholder GEMINI_API_KEY and APP_URL entries; no secrets are hardcoded.
+2. Gap vs. Master Blueprint
+All approved blueprint modules remain unbuilt:
+Public Corporate Website (13 pages): Home, About iPMC, Expertise / Business Divisions, Services, Training Academy, Our Team, Industries, Our Clients, Projects & Impact, Research & Insights, News & Events, Careers, Contact & Business Inquiries.
+Bilingual Foundation: English & Amharic switcher, Noto/Ethiopic typography, translation review states, and localized SEO.
+Backend & Security: Firebase Authentication, Cloud Firestore (approved collections & least-privilege rules), invitation-only accounts, and server-side authorization.
+Workspaces & Operations: Employee Workspace, Executive Management Center, editorial approval workflow, guest comments with moderation, popup system, hybrid Training registration, CRM pipeline, CMS, analytics, and audit logs.
+Deferred (as directed): Private client portal remains out of scope for the initial release.
+3. Preservation Risk & Required Inputs
+Because the workspace contains no legacy iPMC code or authentic company content, I cannot safely invent branding, history, team profiles, clients, testimonials, or achievements without violating your preservation rule.
+Before making any changes, please confirm how you would like to proceed and share whichever authentic assets you have available:
+Existing Website / Brand Assets: Logo file, official brand colors, and any existing pages/code you want imported or preserved.
+Verified Company Information: Official history/registration, mission, vision, values, contact details, office location, divisions, and services (English and/or Amharic).
+Authentic Proof & People: Real team members, clients, testimonials, verified achievements, training programs, or photos you want published (or confirm if we should leave clearly marked placeholders pending your upload).
+First Build Scope: Confirm whether to start with Step 2 (Premium Corporate Website scaffold + bilingual architecture) first, or to also provision Firebase (Auth & Firestore) right away for the workspaces, CMS, and workflows.
+Waiting for your explicit instructions before making any changes.
+I recommend a 21-day iPMC development sprint, with exactly 3 hours per day (63 hours total).
+Since you're also a student, this plan needs to be ambitious but sustainable. We don't want iPMC consuming all your study time, and we don't want you rushing through important engineering decisions.
+My strategy is to spend the first week understanding and preparing the existing website, the second week improving the public corporate experience, and the third week implementing and validating the most important functionality.
+One important decision: We will not attempt to build the entire corporate ecosystem in 21 days. That would compromise quality. These three weeks will establish a strong foundation for it.
+iPMC — 21-Day Development Roadmap
+21-day sprint
+63 hours
+3 hours daily · 7 days per week · 3 development phases
+Week 1
+Audit & Strategy
+Week 2
+Design & Experience
+Week 3
+Implementation & QA
+Primary outcome: a substantially improved, tested corporate website and a clear foundation for future ecosystem development.
+Phase 1 — Week 1: Understand, audit and prepare
+Days 1–7 | 21 hours
+Website professionell umsetzen – primaProfi vermittelt passende Webdesigner in Deutschland
+openpr.de
+Goal: Understand what already exists before touching it. Identify what is good, what needs improvement and what is missing.
+WEEK 1 — WEBSITE AUDIT & STRATEGIC PREPARATION
+Day 1 — Project inspection
+3 hours
+Inspect the entire existing iPMC website.
+Explore every navigation item and page.
+Record all existing functionality.
+Identify the strongest existing sections.
+Identify confusing, outdated or incomplete sections.
+Deliverable: Existing Website Audit — Initial Report.
+Day 2 — Codebase and technical audit
+3 hours
+Inspect the frontend framework and project structure.
+Review dependencies and reusable components.
+Identify the existing backend, database and integrations.
+Review hosting and deployment configuration.
+Identify technical risks and unnecessary dependencies.
+Deliverable: Technical Architecture Report.
+Day 3 — Brand and visual identity audit
+3 hours
+Document existing colors and typography.
+Inspect the official logo and its usage.
+Review imagery, icons and visual consistency.
+Identify typography and layout improvements.
+Record what must not change.
+Deliverable: iPMC Brand Preservation Document.
+Day 4 — Content and corporate information
+3 hours
+Review the homepage wording.
+Review About, Services, Expertise and Team content.
+Identify missing company information.
+Identify weak or generic headlines.
+List information that requires confirmation from iPMC.
+Deliverable: Corporate Content Improvement List.
+Day 5 — User experience and conversion audit
+3 hours
+Evaluate navigation and visitor journeys.
+Check how easily visitors find services.
+Review contact and inquiry pathways.
+Identify confusing layouts and unnecessary steps.
+Review desktop and mobile usability.
+Deliverable: UX and Conversion Audit.
+Day 6 — Design and component research
+3 hours
+Research premium corporate website references.
+Examine professional typography combinations.
+Research suitable animation libraries.
+Discover reusable components from reputable repositories.
+Check licenses, maintenance and compatibility.
+Deliverable: Design Reference and Component Research Document.
+Day 7 — Finalize the improvement specification
+3 hours
+Consolidate the audit reports.
+Compare the current website against the iPMC Master Blueprint.
+Rank improvements by importance.
+Separate immediate improvements from future features.
+Prepare the implementation task list.
+Deliverable: Approved Week 2 Implementation Specification.
+Week 1 completion condition: No major implementation begins until the existing website and its preservation requirements are understood.
+Week 1 milestone: You should know exactly what you're keeping, improving, adding and postponing.
+Phase 2 — Week 2: Premium corporate website experience
+Days 8–14 | 21 hours
+Framer Gallery: Alexis Maison
+Propel Partners
+Website Design for Consulting Firm by Conceptzilla on Dribbble
+Best Red websites | Web Design Inspiration
+17
+Goal: Improve the most important public-facing experience. This is where iPMC should start feeling like a serious, established consulting organization.
+WEEK 2 — CORPORATE WEBSITE DESIGN & EXPERIENCE
+Day 8 — Design system refinement
+3 hours
+Define the approved color tokens without changing brand identity.
+Refine typography hierarchy.
+Define heading, paragraph and button styles.
+Establish spacing and layout rules.
+Standardize cards, borders, shadows and transitions.
+Deliverable: iPMC Design System v1.
+Day 9 — Homepage improvement
+3 hours
+Improve the hero section.
+Refine the primary corporate headline.
+Clarify the company's value proposition.
+Improve calls to action.
+Improve service previews and company introduction.
+Add credibility sections using verified information.
+Deliverable: Improved Homepage.
+Day 10 — About, expertise and services
+3 hours
+Improve the About iPMC experience.
+Organize services and expertise.
+Improve descriptions and content hierarchy.
+Add meaningful visual storytelling.
+Improve links between related services.
+Deliverable: Improved Corporate Information Pages.
+Day 11 — Team, clients and impact
+3 hours
+Improve the team presentation.
+Improve verified client presentation.
+Improve projects and impact sections.
+Create a consistent case-study structure.
+Ensure every claim is authentic and supported.
+Deliverable: Improved Trust and Credibility Sections.
+Day 12 — Insights, news and training
+3 hours
+Improve article discovery and presentation.
+Design article cards and full article layouts.
+Organize article categories.
+Improve training program presentation.
+Improve events and news layouts.
+Deliverable: Improved Knowledge and Training Experience.
+Day 13 — Cinematic motion and interactions
+3 hours
+Implement purposeful hero animations.
+Add subtle scroll-based reveals.
+Improve service-card interactions.
+Add appropriate page transitions.
+Optimize animations for reduced-motion preferences.
+Deliverable: Motion and Interaction Layer.
+Day 14 — Responsive design and bilingual experience
+3 hours
+Improve mobile navigation.
+Test tablet and desktop layouts.
+Check mobile typography and spacing.
+Implement or refine the English/Amharic language foundation.
+Verify Amharic font rendering and text wrapping.
+Deliverable: Responsive and Bilingual Website Foundation.
+Week 2 completion condition: The public website should have a coherent premium experience across its main pages and devices.
+Week 2 milestone: iPMC should communicate its identity, services and expertise much more effectively.
+Phase 3 — Week 3: Core functionality, infrastructure and quality
+Days 15–21 | 21 hours
+CMS İçerik Yönetim Sistemi | Web Tasarım
+demircode.com
+Goal: Move beyond appearance. Establish the essential technical and operational functionality that supports the future ecosystem.
+WEEK 3 — FUNCTIONALITY, FOUNDATION & QUALITY ASSURANCE
+Day 15 — Backend and Firebase assessment
+3 hours
+Review the existing backend.
+Verify Firebase configuration if Firebase is already used.
+Identify required collections and data relationships.
+Review environment variables and secret management.
+Document authentication and storage requirements.
+Deliverable: Backend Foundation Assessment.
+Day 16 — CMS foundation
+3 hours
+Identify which public content should be manageable through a CMS.
+Define homepage content management.
+Define services and team content management.
+Define announcements and events management.
+Design content preview and publishing requirements.
+Deliverable: CMS Foundation Specification or initial implementation, depending on existing infrastructure.
+Day 17 — Authentication and permission foundation
+3 hours
+Define employee and executive access.
+Design invitation-only employee registration.
+Establish role and permission requirements.
+Review server-side authorization.
+Document audit-log requirements.
+Deliverable: Secure Identity and Access Foundation.
+Day 18 — Article workflow foundation
+3 hours
+Define the employee article editor experience.
+Implement or specify draft and submission handling.
+Define executive review actions.
+Define revision and rejection workflows.
+Validate that employees cannot publish their own submissions.
+Deliverable: Editorial Workflow Foundation.
+Day 19 — Contact, inquiries and notifications
+3 hours
+Improve the contact and consultation inquiry forms.
+Validate form input.
+Implement secure submission handling.
+Define inquiry records and follow-up status.
+Establish basic notification requirements.
+Deliverable: Working Inquiry Pathway and Notification Foundation.
+Day 20 — Security, accessibility and performance
+3 hours
+Review access permissions.
+Check form and upload validation.
+Test responsive behavior.
+Check keyboard navigation and contrast.
+Check image optimization and loading.
+Review browser console errors.
+Check reduced-motion behavior.
+Deliverable: Quality and Security Report.
+Day 21 — Full review and project handover
+3 hours
+Test every improved public page.
+Test mobile and desktop experiences.
+Test critical user journeys.
+Verify that existing features remain functional.
+Review all outstanding issues.
+Document completed, incomplete and deferred work.
+Update the iPMC Master Blueprint and development roadmap.
+Deliverable: iPMC 21-Day Sprint Completion Report.
+Week 3 completion condition: All implemented features must pass their relevant tests. Anything incomplete must be clearly documented rather than falsely marked complete.
+Week 3 milestone: The website has a stronger technical foundation and a documented path toward the complete ecosystem.
+4. Your daily three-hour working structure
+I recommend keeping the same routine every day. It reduces decision fatigue and makes it easier to balance school and development.
+Daily 180-minute routine
+Planning and learning
+30 min
+Understand the task, inspect documentation and plan the implementation.
+Focused development
+120 min
+Build, improve, write code and integrate components.
+Testing and documentation
+30 min
+Test your changes, save progress and record the next task.
+Total
+3 hours
+You don't have to complete a task at the expense of understanding it. If something takes longer, document it and continue the next day.
+5. Interactive 21-day progress tracker
+Use this to track your work. Your progress is calculated automatically.
+Sprint progress
+0%
+0 of 21 days completed
+Week 1: Audit0/7 completed
+Day 1: Inspect website and pages
+Day 2: Inspect codebase and architecture
+Day 3: Audit brand and visual identity
+Day 4: Audit company content
+Day 5: Audit UX and conversion
+Day 6: Research design and components
+Day 7: Finalize improvement specification
+Week 2: Experience0/7 completed
+Week 3: Foundation0/7 completed
+Reset progressThis tracker is for this session; keep a separate copy of your progress if you want a permanent record.
+6. What should NOT consume these three weeks?
+These features remain in the master roadmap, but I deliberately wouldn't prioritize them in this sprint:
+Full private client portal.
+Advanced AI knowledge assistant.
+Complex business intelligence dashboards.
+Digital certificates.
+Advanced CRM automation.
+Large-scale knowledge graph.
+Complex 3D experiences across every page.
+They are valuable, but the corporate website and its core foundations deserve attention first.
+7. What success looks like after 21 days
+Expected sprint outcome
+Existing iPMC website audited and protected.
+Clear, refined corporate design system.
+Improved homepage, services and corporate information.
+Stronger team, client, impact and Insights presentation.
+Better mobile experience and bilingual foundation.
+Core CMS and employee publishing architecture established.
+Contact and inquiry experience improved.
+Security, performance and accessibility reviewed.
+Tested progress report and next-phase roadmap.
+One final recommendation: Because you're a student, protect your academic schedule. Treat the three hours as a focused development commitment, not an obligation to work late to catch up. If you miss a day, shift the remaining tasks instead of sacrificing your study or sleep.
+The objective is not merely to finish a website in 21 days. It's to become a better developer while building a genuinely professional product.
+At the end of these three weeks, iPMC should be noticeably better—and you'll understand the system you've built, not just have code generated for it.
+Gemini Helium
+Ran for 2m 10s
+
+Worked for 2m 10s
+Configure metadata, fonts, and design tokens
+Done
+Create 21-day sprint data and types
+Done
+Build persistent state and report export
+Done
+Build sidebar, overview, and roadmap views
+Done
+Build 180-minute routine timer and scope views
+Done
+Verify build and code quality
+Done
+I built your interactive iPMC 21-Day Sprint Hub to manage all 21 days (63 hours) across the three phases, complete with searchable daily checklists, deliverable status tracking, autosaving engineering notes, a 180-minute routine timer (30m planning / 120m development / 30m testing), and one-click Markdown report export. Progress is saved automatically in your browser with a confirmation-guarded reset option, and no company facts, brand colors, logos, or backend services were invented or prematurely added. Share the authentic iPMC assets or let me know which day's deliverable you want to work on next.
+Add subtle audio notification cues when a 180-minute daily routine timer block completes.
+Gemini Helium
+Ran for 45s
+
+Worked for 45s
+Added subtle synthesized Web Audio completion chimes to the 180-minute routine timer, with a distinct gentle chime for each block (planning, development, and testing) paired with an inline completion message when a countdown reaches zero. A persisted Completion chime: On/Off toggle and Test chime button sit below the timer controls so you can preview or mute the sound anytime.
+Add a settings toggle in the Routine Timer view to enable or disable audio notification cues and adjust volume.
+Gemini Helium
+Ran for 31s
+
+Worked for 31s
+Added an expandable Audio settings panel below the routine timer controls with an enable/disable switch for completion chimes, a 0–100% volume slider, and a Test chime button that previews the current block's chime at the selected level. Both the mute toggle and volume level are persisted in your browser and reflected in the quiet status line (On · 70% or Muted).
+Add audio settings controls (enable/disable toggle and volume slider) to the Routine Timer view using Web Audio API synthesized chimes when timer blocks complete.
+Gemini Helium
+Ran for 37s
+
+Worked for 36s
+The Web Audio completion chime controls are now displayed directly in the Routine Timer view below the main action buttons—no extra click required—so you can immediately toggle chimes on or off, adjust volume (0–100%), and preview the selected block's chime with the Test button. Both settings persist in your browser automatically and play soft, distinct synthesized chimes when a planning, development, or testing block finishes.
+pip install motionsite-web-bulidesbei
+Gemini Helium
+Ran for 10s
+
+Worked for 10s
+motionsite-web-bulidesbei isn't a valid package, and this workspace is a React + Vite + TypeScript app rather than a Python environment, so I didn't run pip install. That name appears to reference the MotionSites Web Builder Claude Code skill plugin (motionsites-web-builder@motionsites), which can't be installed as an app dependency here.
+If you want to add cinematic scroll and transition animations directly to this app (as planned for Day 13 of your roadmap), tell me and I can install Motion for React (motion) and/or GSAP (gsap) via npm instead.
+Integrate recharts in the Overview view to display a visual breakdown of time spent per routine block and sprint milestone completion rates over the 21 days.
+Gemini Helium
+Ran for 1m 2s
+
+Worked for 1m 2s
+Installed recharts and added two live charts to the Overview view: a Time by routine block bar chart comparing your logged hours against the 21-day target (10.5h planning, 42h development, 10.5h testing & docs), and a 21-day milestone completion chart plotting your cumulative completion rate against a steady daily pace line. Both charts update automatically from your saved progress, include detailed hover tooltips, and clicking any day on the milestone chart opens that day directly in the roadmap.
+i want to deploy this web
+in git hub
+Gemini Helium
+Ran for 3s
+
+Worked for 4s
+Use the button above to connect and push your project to GitHub. Once it's in your repository, you can deploy the built dist/ folder with GitHub Pages (or ask if you want a GitHub Actions workflow added to automate it).
+Sync to GitHub
+Sync changes to your app to a repository on GitHub
+Create a GitHub Actions CI workflow in .github/workflows/deploy.yml to automatically build and deploy this Vite React application to GitHub Pages on every push to main.
+Gemini Helium
+Ran for 31s
+
+Worked for 31s
+Created .github/workflows/deploy.yml to automatically install dependencies, type-check, build with the proper GitHub Pages base path, copy an SPA 404.html fallback, and deploy dist/ on every push to main (or manual run via workflow_dispatch). It also handles the absence of a package-lock.json cleanly by falling back to npm install when needed.
+After pushing to GitHub, open your repository's Settings → Pages → Build and deployment and set Source to GitHub Actions to enable automatic deployments.
+i think it did not send my git hub
+Gemini Helium
+Ran for 11s
+
+Worked for 11s
+Right — I only created the .github/workflows/deploy.yml file inside this workspace; I can't push directly to your GitHub account from here.
+Use the GitHub button above to connect your account, select or create your repository, and push the project (which will include .github/workflows/deploy.yml). After you see the files in your GitHub repo, enable Settings → Pages → Source: GitHub Actions and the site will build and deploy automatically.
